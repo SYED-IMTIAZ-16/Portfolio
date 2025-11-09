@@ -11,12 +11,12 @@ import {
 import { Line, Logo, Row, Text } from "@once-ui-system/core";
 
 const person: Person = {
-  firstName: "Syed Raqueed",
-  lastName: "Bin Alvee",
-  name: "Syed Raqueed Bin Alvee",
-  role: "Electrical & Embedded Systems Engineer (Firmware)",
-  avatar: "/images/avatar.webp",
-  email: "raqueed@outlook.com",
+  firstName: "Syed",
+  lastName: "Nafiz Imtiaz",
+  name: "Syed Nafiz Imtiaz",
+  role: "Computer & Electrical Engineer And Construction Management ",
+  avatar: "/images/about/nafiz.jpg.webp",
+  email: "syed.imtiaz@go.stcloudstate.edu",
   location: "America/Chicago",
   languages: ["English", "Bangla"],
 };
@@ -28,11 +28,11 @@ const newsletter: Newsletter = {
 };
 
 const social: Social = [
-  { name: "GitHub", icon: "github", link: "https://github.com/raqueed" },
+  { name: "GitHub", icon: "github", link: "https://github.com/SYED-IMTIAZ-16" },
   {
     name: "LinkedIn",
     icon: "linkedin",
-    link: "https://www.linkedin.com/in/raqueed-alvee-270b541a5/",
+    link: "www.linkedin.com/in/syed-nafiz-imtiaz-38254b200/",// eta cholteche na eta niye kaj korete hobe abar .
   },
   { name: "Email", icon: "email", link: `mailto:${person.email}` },
 ];
@@ -58,13 +58,14 @@ const home: Home = {
     href: "/work",
   },
   subline: (
-    <>
-      I’m {person.firstName.split(" ")[0]}, a firmware/embedded engineer at
-      Milwaukee Tool Chicago, building production-ready firmware, device↔cloud
-      protocols, and automated testing for connected products. Prior research
-      explored AI-driven security for industrial systems.
-    </>
-  ),
+  <>
+    Im {person.firstName.split(" ")[0]}, a Computer & Electrical Engineering
+    student at SCSU. I enjoy embedded systems, PCB/circuit projects, and
+    building practical tools with C/C++ and Python. Im actively looking for
+    internships and cool projects to learn from.
+  </>
+),
+
 
   spotlights: [
     {
@@ -341,30 +342,28 @@ const about: About = {
   avatar: { display: true },
   calendar: { display: false, link: "" },
 
-  intro: {
-    display: true,
-    title: "Introduction",
-    description: (
-      <>
-        {person.firstName} is a Chicago-based firmware engineer focused on
-        embedded systems and secure IoT. He ships resilient device software
-        (STM32, FreeRTOS, BLE/Cellular/Wi-Fi), implements OTA and telemetry
-        pipelines, and builds automated validation (PyTest/Jenkins/HIL). His
-        prior research explored AI-driven threat detection and cyber-physical
-        testbeds for critical power systems.
-      </>
-    ),
-  },
+ intro: {
+  display: true,
+  title: "Introduction",
+  description: (
+    <>
+      {person.firstName} is a Computer & Electrical Engineering student at
+      St. Cloud State University. He enjoys hands-on circuit work, embedded
+      programming, and learning by building. Interests include IoT devices,
+      microcontrollers, and practical engineering that helps people.
+    </>
+  ),
+},
 
   work: {
     display: true,
     title: "Work Experience",
     experiences: [
       {
-        company: "Milwaukee Tool",
-        timeframe: "Jan 2024 – Present",
-        role: "Electrical Engineer II · Platform IoT",
-        logo: "/images/about/work_milwaukee.webp",
+        company: "Braun Intertec",
+        timeframe: "May 2026 – Nov 2026",
+        role: "Civil Engineering & Construction Materials",
+        logo: "/images/about/braun.jpg.webp",
         achievements: [
           <>
             Built and scaled firmware and automated validation across
